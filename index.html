@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Braulio.dev</title>
+  <meta name="description" content="Portafolio de Braulio - Desarrollador Web y Licenciado en Ciencias Computacionales">
+
+  <!-- IMPORTAMOS LAS FUENTES DE GOOGLE FONTS -->
+  <!-- SIN ESTO Space Mono e Inter NO FUNCIONAN -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- BARRA DE NAVEGACIÓN -->
+  <nav id="navbar">
+
+    <!-- ERROR CORREGIDO: nav-logo SOLO contiene el texto del logo -->
+    <!-- Antes: ul y btn-contacto estaban DENTRO de nav-logo (incorrecto) -->
+    <!-- Ahora: son HERMANOS de nav-logo dentro del nav (correcto) -->
+    <div class="nav-logo">
+      Braulio<span class="accent">.dev</span>
+    </div>
+
+    <ul class="nav-links">
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#sobre-mi">Sobre mí</a></li>
+      <li><a href="#proyectos">Proyectos</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+
+    <a href="#contacto" class="btn-contacto">Contacto</a>
+
+    <!-- BOTÓN HAMBURGUESA PARA MÓVIL -->
+    <!-- FALTABA ESTE BOTÓN — sin él el menú móvil no funciona -->
+    <!-- LAS 3 SPANS FORMAN EL ÍCONO ☰ CON CSS -->
+    <button class="menu-toggle" aria-label="Abrir menú">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+  </nav>
+
+  <!-- SECCIÓN DE INICIO -->
+  <section id="inicio" class="hero">
+
+    <!-- hero-content Y hero-imagen SON HERMANOS DENTRO DEL HERO -->
+    <div class="hero-content">
+
+      <!-- ERROR CORREGIDO: status-badge SOLO CONTIENE EL BADGE -->
+      <!-- Antes: el h1, p, botones estaban DENTRO del status-badge (incorrecto) -->
+      <!-- Ahora: status-badge es solo el badge, los demás son hermanos (correcto) -->
+      <div class="status-badge">
+        <span class="status-dot"></span>
+        Disponible para nuevos proyectos
+      </div>
+
+      <h1 class="hero-titulo">
+        Hola, soy <span class="accent">Braulio</span>
+      </h1>
+
+      <p class="hero-subtitulo">
+        Licenciado en Ciencias Computacionales <span class="cursor">│</span>
+      </p>
+
+      <p class="hero-descripcion">
+        Desarrollo web modernas, limpias y funcionales.
+        Apasionado por el diseño y la experiencia de usuario.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#proyectos" class="btn-primario">Ver Proyectos</a>
+        <a href="#" class="btn-secundario" download>Descargar CV</a>
+      </div>
+
+    </div>
+
+    <!-- ERROR CORREGIDO: hero-imagen ES HERMANO DE hero-content -->
+    <!-- Antes: estaba DENTRO de hero-content (incorrecto) -->
+    <!-- Ahora: está al mismo nivel que hero-content (correcto) -->
+    <div class="hero-imagen">
+      <img src="Elegante.jpeg" alt="Foto de Braulio">
+    </div>
+
+  </section>
+
+  <!-- SECCIÓN DE SOBRE MÍ -->
+  <section id="sobre-mi" class="about">
+
+    <div class="section-label">// SOBRE MÍ</div>
+    <h2 class="section-titulo">¿Quién soy?</h2>
+
+    <div class="about-grid">
+
+      <div class="about-texto">
+        <p>Soy Braulio Amuchategui, Licenciado en Ciencias Computacionales
+          especializado en el desarrollo de páginas web.</p>
+        <p>Con experiencia en el desarrollo de soluciones modernas y eficientes.</p>
+      </div>
+
+      <div class="about-stats">
+        <div class="stat">
+          <span class="stat-numero">10+</span>
+          <span class="stat-label">Proyectos</span>
+        </div>
+        <div class="stat">
+          <span class="stat-numero">3+</span>
+          <span class="stat-label">Años de experiencia</span>
+        </div>
+        <div class="stat">
+          <span class="stat-numero">5+</span>
+          <span class="stat-label">Tecnologías dominadas</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SECCIÓN DE HABILIDADES -->
+  <section id="habilidades" class="skills">
+
+    <div class="section-label">// HABILIDADES</div>
+    <h2 class="section-titulo">Lo que domino</h2>
+
+    <div class="skills-grid">
+
+      <div class="skill-card">
+        <span class="skill-icono">🌐</span>
+        <span class="skill-nombre">HTML & CSS</span>
+      </div>
+
+      <div class="skill-card">
+        <span class="skill-icono">⚡</span>
+        <span class="skill-nombre">JavaScript</span>
+      </div>
+
+      <div class="skill-card">
+        <span class="skill-icono">⚛️</span>
+        <span class="skill-nombre">React</span>
+      </div>
+
+      <div class="skill-card">
+        <span class="skill-icono">🐍</span>
+        <span class="skill-nombre">Python</span>
+      </div>
+
+      <div class="skill-card">
+        <span class="skill-icono">🗄️</span>
+        <span class="skill-nombre">SQL</span>
+      </div>
+
+      <div class="skill-card">
+        <span class="skill-icono">🐙</span>
+        <span class="skill-nombre">Git & GitHub</span>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SECCIÓN DE PROYECTOS -->
+  <section id="proyectos" class="projects">
+
+    <div class="section-label">// PROYECTOS</div>
+    <h2 class="section-titulo">Lo que he desarrollado</h2>
+
+    <!-- ERROR CORREGIDO: LOS ARTICLE VAN DENTRO DEL PROJECTS-GRID -->
+    <!-- Antes: estaban FUERA de la sección, después del footer (incorrecto) -->
+    <!-- Ahora: están DENTRO del grid donde deben estar (correcto) -->
+    <div class="projects-grid">
+
+      <article class="project-card">
+        <div class="project-imagen">
+          <span class="project-icono">&lt;/&gt;</span>
+        </div>
+        <div class="project-info">
+          <h3 class="project-titulo">Nombre del Proyecto</h3>
+          <p class="project-desc">Descripción del proyecto...</p>
+          <div class="project-tags">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JavaScript</span>
+          </div>
+          <div class="project-links">
+            <a href="#" target="_blank" class="project-link">Ver demo →</a>
+            <a href="#" target="_blank" class="project-link">GitHub →</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card">
+        <div class="project-imagen">
+          <span class="project-icono">🐍</span>
+        </div>
+        <div class="project-info">
+          <h3 class="project-titulo">Proyecto Python</h3>
+          <p class="project-desc">
+            Descripción de tu proyecto. Cuéntale al visitante
+            qué problema resuelve y cómo lo construiste.
+          </p>
+          <div class="project-tags">
+            <span class="tag">Python</span>
+            <span class="tag">SQL</span>
+          </div>
+          <div class="project-links">
+            <a href="#" target="_blank" class="project-link">Ver demo →</a>
+            <a href="#" target="_blank" class="project-link">GitHub →</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card featured">
+        <div class="project-imagen">
+          <span class="project-icono">⭐</span>
+        </div>
+        <div class="project-info">
+          <span class="featured-badge">Destacado</span>
+          <h3 class="project-titulo">Tu Proyecto Favorito</h3>
+          <p class="project-desc">
+            El proyecto del que más orgulloso estás.
+            Explica qué lo hace especial y qué aprendiste.
+          </p>
+          <div class="project-tags">
+            <span class="tag">React</span>
+            <span class="tag">Node.js</span>
+          </div>
+          <div class="project-links">
+            <a href="#" target="_blank" class="project-link">Ver demo →</a>
+            <a href="#" target="_blank" class="project-link">GitHub →</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- SECCIÓN DE CONTACTO -->
+  <section id="contacto" class="contact">
+
+    <div class="section-label">// CONTACTO</div>
+    <h2 class="section-titulo">Hablemos</h2>
+
+    <p class="contact-desc">
+      ¿Tienes un proyecto en mente? Me encantaría escucharte.
+    </p>
+
+    <div class="contact-links">
+      <a href="mailto:bamuchdev@gmail.com" class="contact-btn">
+        📧 Enviar correo
+      </a>
+      <a href="https://github.com/BamuchDev" target="_blank" class="contact-btn">
+        🐙 GitHub
+      </a>
+      <a href="https://www.linkedin.com/in/braulio-amuchategui-5195333b9" target="_blank" class="contact-btn">
+        💼 LinkedIn
+      </a>
+    </div>
+
+  </section>
+
+  <!-- PIE DE PÁGINA -->
+  <footer>
+    <p>Hecho con <span class="accent">♥</span> por Braulio · 2026</p>
+  </footer>
+
+  <!-- SCRIPT AL FINAL DEL BODY -->
+  <!-- SIEMPRE AL FINAL: EL NAVEGADOR LEE DE ARRIBA A ABAJO -->
+  <!-- SI EL SCRIPT VA ARRIBA, LOS ELEMENTOS AÚN NO EXISTEN CUANDO JS LOS BUSCA -->
+  <script src="script.js"></script>
+
+</body>
+</html>
